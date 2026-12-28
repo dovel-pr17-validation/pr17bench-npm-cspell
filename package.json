@@ -99,7 +99,7 @@
   },
   "devDependencies": {
     "@cspell/cspell-tools": "workspace:*",
-    "@cspell/dict-en_us": "^4.4.43",
+    "@cspell/dict-en_us": "^4.4.46",
     "@cspell/eslint-plugin": "workspace:*",
     "@eslint/js": "^10.0.1",
     "@internal/scripts": "workspace:*",
