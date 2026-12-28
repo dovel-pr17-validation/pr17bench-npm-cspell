@@ -49,14 +49,14 @@
     "watch": "tsdown --watch"
   },
   "dependencies": {
-    "@rollup/pluginutils": "^5.5.1",
+    "@rollup/pluginutils": "^5.6.1",
     "cspell-config-lib": "workspace:*",
     "cspell-trie-lib": "workspace:*",
-    "unplugin": "^3.7.0"
+    "unplugin": "^3.8.0"
   },
   "devDependencies": {
     "@cspell/cspell-types": "workspace:*",
-    "@cspell/dict-html-symbol-entities": "^4.0.5",
+    "@cspell/dict-html-symbol-entities": "^4.0.6",
     "@sxzz/test-utils": "^0.5.20",
     "rollup": "^4.67.5",
     "vitest": "~4.1.12"
